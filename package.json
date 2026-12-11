@@ -17,14 +17,14 @@
     "framer-motion": "^14.6.0",
     "jwt-decode": "^4.0.0",
     "lucide-react": "^1.61.0",
-    "react": "^19.2.7",
+    "react": "^19.3.1",
     "react-dom": "^19.2.7",
     "react-force-graph-2d": "^1.29.1",
     "react-router-dom": "^7.18.2"
   },
   "devDependencies": {
     "@types/node": "^26.6.5",
-    "@types/react": "^19.2.17",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.3",
     "gh-pages": "^6.3.0",
